@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/charmbracelet/bubbletea v1.3.11
-	github.com/charmbracelet/lipgloss v1.1.1
+	github.com/charmbracelet/lipgloss/v2 v2.1.2
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
 	k8s.io/client-go v0.38.0
